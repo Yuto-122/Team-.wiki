@@ -1,1 +1,0 @@
-[Gitあれこれ](https://github.com/TamakiRyotaro/gyoza-fes_c/wiki/Git%E3%81%82%E3%82%8C%E3%81%93%E3%82%8C)
